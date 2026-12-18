@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-18T10:27:32Z",
+  "version": 3,
+  "updatedAt": "2026-12-18T18:33:41Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -12,14 +12,16 @@
           "key": "gradual",
           "videoId": "Ki3pY5BPxSM",
           "title": "حفظ سورة الفاتحة للأطفال بالتدريج | Surah Al-Fatiha for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "nqCrHmffvzs",
           "title": "سورة الفاتحة مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Fatiha for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -34,7 +36,8 @@
           "videoId": "udFC3z6wJ-8",
           "title": "سورة النبأ مكررة للأطفال | حفظ وترديد ٣ مرات | Surah An-Naba for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -49,7 +52,8 @@
           "videoId": "lCWcDPSi3XY",
           "title": "سورة النازعات مكررة للأطفال | حفظ وترديد ٣ مرات | Surah An-Naziat for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -64,7 +68,8 @@
           "videoId": "vvf94jvWOZs",
           "title": "سورة عبس مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Abasa for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -79,7 +84,8 @@
           "videoId": "bQ44Db_XW4U",
           "title": "سورة التكوير مكررة للأطفال | حفظ وترديد ٣ مرات | Surah At-Takwir for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -94,7 +100,8 @@
           "videoId": "PBDMYTdFOYw",
           "title": "سورة الانفطار مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Infitar for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -109,7 +116,8 @@
           "videoId": "fFdbGT8bwsE",
           "title": "سورة المطففين مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Mutaffifin for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -124,7 +132,8 @@
           "videoId": "ovDlQQ9E_O0",
           "title": "سورة الانشقاق مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Inshiqaq for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -139,7 +148,8 @@
           "videoId": "oKypox16osc",
           "title": "سورة البروج مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Buruj for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -154,7 +164,8 @@
           "videoId": "Vr9h2rdGNhM",
           "title": "سورة الطارق مكررة للأطفال | حفظ وترديد ٣ مرات | Surah At-Tariq for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -169,7 +180,8 @@
           "videoId": "GboucB-MyfA",
           "title": "سورة الأعلى مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Ala for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -184,7 +196,8 @@
           "videoId": "P0xga58zAAY",
           "title": "سورة الغاشية مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Ghashiyah for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -199,7 +212,8 @@
           "videoId": "kjMQqub6FCc",
           "title": "سورة الفجر مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Fajr for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -214,7 +228,8 @@
           "videoId": "w0DSbWXEj9s",
           "title": "سورة البلد مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Balad for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -228,14 +243,16 @@
           "key": "gradual",
           "videoId": "JP2nJpgflSI",
           "title": "حفظ سورة الشمس للأطفال بالتدريج | Surah Ash-Shams for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "dALY_yseqQU",
           "title": "سورة الشمس مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Ash-Shams for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -249,7 +266,8 @@
           "key": "gradual",
           "videoId": "AiEHShAqWqk",
           "title": "حفظ سورة الليل للأطفال بالتدريج | Surah Al-Layl for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -263,14 +281,16 @@
           "key": "gradual",
           "videoId": "IC7wOe-s5D4",
           "title": "حفظ سورة الضحى للأطفال بالتدريج | Surah Ad-Duha for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "EozXJYgLuh4",
           "title": "سورة الضحى مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Ad-Duha for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -284,14 +304,16 @@
           "key": "gradual",
           "videoId": "4c8riH2WUC4",
           "title": "حفظ سورة الشرح للأطفال بالتدريج | Surah Ash-Sharh for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "F1sVy3HqYRs",
           "title": "سورة الشرح مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Ash-Sharh for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -305,14 +327,16 @@
           "key": "gradual",
           "videoId": "nrjOqvFLvt4",
           "title": "حفظ سورة التين للأطفال بالتدريج | Surah At-Tin for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "8kAe9cWTJMI",
           "title": "سورة التين مكررة للأطفال | حفظ وترديد ٣ مرات | Surah At-Tin for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -326,14 +350,16 @@
           "key": "gradual",
           "videoId": "sQFSlGgHLDw",
           "title": "حفظ سورة العلق للأطفال بالتدريج | Surah Al-Alaq for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "e5YyEz0bIU0",
           "title": "سورة العلق مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Alaq for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -347,14 +373,16 @@
           "key": "gradual",
           "videoId": "9LGQFrNXZw0",
           "title": "حفظ سورة القدر للأطفال بالتدريج | Surah Al-Qadr for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "pxIjkog7RS4",
           "title": "سورة القدر مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Qadr for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -368,14 +396,16 @@
           "key": "gradual",
           "videoId": "ZWsdRcCb-G4",
           "title": "حفظ سورة البينة للأطفال بالتدريج | Surah Al-Bayyinah for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "B_MF-cVVhCg",
           "title": "سورة البينة مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Bayyinah for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -389,14 +419,16 @@
           "key": "gradual",
           "videoId": "d7wwIEZfQ2A",
           "title": "حفظ سورة الزلزلة للأطفال بالتدريج | Surah Az-Zalzalah for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "imxTzbFpdvc",
           "title": "سورة الزلزلة مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Az-Zalzalah for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -410,14 +442,16 @@
           "key": "gradual",
           "videoId": "rzugY7_Pl9g",
           "title": "حفظ سورة العاديات للأطفال بالتدريج | Surah Al-Adiyat for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "fxTI5r6aYok",
           "title": "سورة العاديات مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Adiyat for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -431,14 +465,16 @@
           "key": "gradual",
           "videoId": "_knNZVzUFoI",
           "title": "حفظ سورة القارعة للأطفال بالتدريج | Surah Al-Qariah for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
           "videoId": "IxBZn6I5fyA",
           "title": "سورة القارعة مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Qariah for Kids",
           "format": "video",
-          "variant": "3x"
+          "variant": "3x",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -452,7 +488,8 @@
           "key": "gradual",
           "videoId": "qvGmh6X4Ky8",
           "title": "حفظ سورة التكاثر للأطفال بالتدريج | Surah At-Takathur for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -465,9 +502,11 @@
               "videoId": "-esu-pA5x44",
               "title": "سورة التكاثر ٣٠ دقيقة تكرار للأطفال | Surah At-Takathur 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -481,7 +520,8 @@
           "key": "gradual",
           "videoId": "NqSEXs2JaXE",
           "title": "حفظ سورة العصر للأطفال بالتدريج | Surah Al-Asr for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -494,15 +534,18 @@
               "videoId": "a1ThlcI9fbc",
               "title": "Surah Al Asr for Kids Repeated 30 Minutes | سورة العصر مكررة",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "Wq5BviNkHaw",
               "title": "سورة العصر مكررة للأطفال | كل آية مرتين | Surah Al-Asr for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -516,7 +559,8 @@
           "key": "gradual",
           "videoId": "pWnjja2id3U",
           "title": "حفظ سورة الهمزة للأطفال بالتدريج | Surah Al-Humazah for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -529,15 +573,18 @@
               "videoId": "sjqL2b6B1pg",
               "title": "سورة الهمزة ٣٠ دقيقة تكرار للأطفال | Surah Al-Humazah 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "QUvlSscEhQ0",
               "title": "سورة الهمزة مكررة للأطفال | كل آية مرتين | Surah Al-Humazah for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -551,7 +598,8 @@
           "key": "gradual",
           "videoId": "-M7iofduCsI",
           "title": "حفظ سورة الفيل للأطفال بالتدريج | Surah Al-Fil for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -564,15 +612,18 @@
               "videoId": "3lk-FsIPtYY",
               "title": "سورة الفيل ٣٠ دقيقة تكرار للأطفال | Surah Al-Fil 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "5c479Y_eQ9U",
               "title": "سورة الفيل مكررة للأطفال | كل آية مرتين | Surah Al-Fil for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -586,7 +637,8 @@
           "key": "gradual",
           "videoId": "Ht_ufOdB7RM",
           "title": "حفظ سورة قريش للأطفال بالتدريج | Surah Quraysh for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -599,15 +651,18 @@
               "videoId": "xTHdUHXfz-c",
               "title": "سورة قريش ٣٠ دقيقة تكرار للأطفال | Surah Quraysh 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "9BBLYFCpCaY",
               "title": "سورة قريش مكررة للأطفال | كل آية مرتين | Surah Quraysh for Kids",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -621,7 +676,8 @@
           "key": "gradual",
           "videoId": "neArnfZDG0A",
           "title": "حفظ سورة الماعون للأطفال بالتدريج | Surah Al-Maun for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -634,21 +690,25 @@
               "videoId": "GYeMCTMBPFc",
               "title": "سورة الماعون ٣٠ دقيقة تكرار للأطفال | Surah Al-Maun 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "3Aauhg7U-Dk",
               "title": "سورة الماعون مكررة للأطفال | كل آية مرتين | Surah Al-Maun for Kids",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             },
             {
               "videoId": "J3tjjHZEOe4",
               "title": "سورة الماعون مكررة للأطفال | كل آية مرتين | Surah Al-Maun for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -662,7 +722,8 @@
           "key": "gradual",
           "videoId": "Y5-xq2qMHHk",
           "title": "حفظ سورة الكوثر للأطفال بالتدريج | Surah Al-Kawthar for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -675,15 +736,18 @@
               "videoId": "RxzsN6jwbQs",
               "title": "سورة الكوثر ٣٠ دقيقة تكرار للأطفال | Surah Al-Kawthar 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "kjWyWBIx5Gw",
               "title": "سورة الكوثر مكررة للأطفال | كل آية مرتين | Surah Al-Kawthar for Kids",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -697,13 +761,15 @@
           "key": "listen",
           "videoId": "i4bmxDTXlSE",
           "title": "Surah Al-Kafirun Repeated for Kids | Listen & Repeat on Your Own | Alam Shator",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "gradual",
           "videoId": "gj-dcg15ZbM",
           "title": "حفظ سورة الكافرون للأطفال بالتدريج | Surah Al-Kafirun for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -716,15 +782,18 @@
               "videoId": "KM0RwUSnjlQ",
               "title": "سورة الكافرون ٣٠ دقيقة تكرار للأطفال | Surah Al-Kafirun 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "_kjNgWQllVQ",
               "title": "سورة الكافرون مكررة للأطفال | كل آية مرتين | Surah Al-Kafirun for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     },
@@ -738,13 +807,15 @@
           "key": "listen",
           "videoId": "dlyfiC7mE6I",
           "title": "سورة النصر مكررة للأطفال | اسمع وردّد بنفسك | Surah An-Nasr",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "gradual",
           "videoId": "EqaKAR6jdIY",
           "title": "حفظ سورة النصر للأطفال بالتدريج | Surah An-Nasr for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -757,21 +828,25 @@
               "videoId": "Y6sSlA9XRis",
               "title": "سورة النصر ٣٠ دقيقة تكرار للأطفال | Surah An-Nasr 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "Fjs8OPZ5E_o",
               "title": "سورة النصر مكررة للأطفال | كل آية مرتين | Surah An-Nasr for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "quiz",
           "videoId": "DKAi9QVRSso",
           "title": "اختبار حفظ سورة النصر للأطفال | اختبر نفسك | Surah An-Nasr Quiz for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -790,9 +865,11 @@
             {
               "videoId": "d1PeqOMG2uU",
               "title": "حفظ سورة المسد للأطفال بالتدريج | Surah Al-Masad for Kids",
-              "format": "video"
+              "format": "video",
+              "orientation": "horizontal"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -805,21 +882,25 @@
               "videoId": "RWTA0fqCwXw",
               "title": "سورة المسد مكررة للأطفال | كل آية مرتين | Surah Al-Masad for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             },
             {
               "videoId": "oow-HMJm68E",
               "title": "سورة المسد ٣٠ دقيقة تكرار للأطفال | Surah Al-Masad 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "quiz",
           "videoId": "8gP5HRxkYsk",
           "title": "اختبار حفظ سورة المسد للأطفال | اختبر نفسك | Surah Al-Masad Quiz for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -833,13 +914,15 @@
           "key": "listen",
           "videoId": "hHHMcv4fCFA",
           "title": "سورة الإخلاص مكررة للأطفال | اسمع وردّد بنفسك | Surah Al-Ikhlas",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "gradual",
           "videoId": "PBMAqerjakE",
           "title": "حفظ سورة الإخلاص للأطفال بالتدريج | Surah Al-Ikhlas for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -852,21 +935,25 @@
               "videoId": "O4K4onsuTdg",
               "title": "سورة الإخلاص ٣٠ دقيقة تكرار للأطفال | Surah Al-Ikhlas 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "IXV77t0tifc",
               "title": "سورة الإخلاص مكررة للأطفال | كل آية مرتين | Surah Al-Ikhlas for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "quiz",
           "videoId": "Xt6PBfY9P_s",
           "title": "اختبار حفظ سورة الإخلاص للأطفال | اختبر نفسك | Surah Al-Ikhlas Quiz for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -880,7 +967,8 @@
           "key": "listen",
           "videoId": "Ti5gNZxhPZE",
           "title": "سورة الفلق مكررة للأطفال | اسمع وردّد بنفسك | Surah Al-Falaq",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "gradual",
@@ -891,9 +979,11 @@
             {
               "videoId": "LHeA4H9YpXE",
               "title": "حفظ سورة الفلق للأطفال بالتدريج | Surah Al-Falaq for Kids",
-              "format": "video"
+              "format": "video",
+              "orientation": "horizontal"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -906,21 +996,25 @@
               "videoId": "FNUvFTbKX6c",
               "title": "سورة الفلق ٣٠ دقيقة تكرار للأطفال | Surah Al-Falaq 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "zeNwA8dvjzQ",
               "title": "Surah Al-Falaq Repeated for Kids #shorts",
               "format": "short",
-              "variant": "unspecified"
+              "variant": "unspecified",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "quiz",
           "videoId": "uFOnX1HUARU",
           "title": "اختبار حفظ سورة الفلق للأطفال | اختبر نفسك | Surah Al-Falaq Quiz for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         }
       ]
     },
@@ -934,13 +1028,15 @@
           "key": "listen",
           "videoId": "A-SLfg1wbjU",
           "title": "سورة الناس مكررة للأطفال | اسمع وردّد بنفسك | Surah An-Nas",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "gradual",
           "videoId": "8FTzz5mae7o",
           "title": "حفظ سورة الناس للأطفال بالتدريج | Surah An-Nas for Kids",
-          "format": "video"
+          "format": "video",
+          "orientation": "horizontal"
         },
         {
           "key": "repeat",
@@ -953,15 +1049,18 @@
               "videoId": "ZGOUkoJDQPs",
               "title": "سورة الناس ٣٠ دقيقة تكرار للأطفال | Surah An-Nas 30 Min Repetition",
               "format": "video",
-              "variant": "30min"
+              "variant": "30min",
+              "orientation": "horizontal"
             },
             {
               "videoId": "nc1HTnRnRow",
               "title": "سورة الناس مكررة للأطفال | كل آية مرتين | Surah An-Nas for Kids #shorts",
               "format": "short",
-              "variant": "2x"
+              "variant": "2x",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         },
         {
           "key": "quiz",
@@ -972,9 +1071,11 @@
             {
               "videoId": "Cm3gWRJPqM0",
               "title": "اختبر نفسك في سورة الناس | Surah An-Nas Quiz #shorts",
-              "format": "short"
+              "format": "short",
+              "orientation": "vertical"
             }
-          ]
+          ],
+          "orientation": "horizontal"
         }
       ]
     }
@@ -985,217 +1086,248 @@
       "title": "قصة سيدنا هود عليه السلام وقوم عاد للأطفال | قصص الأنبياء للأطفال",
       "videoId": "HxF7X-YBgRI",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "mlGQD1ZbDbw",
       "title": "قصة سيدنا سليمان والهدهد وبلقيس للأطفال | قصص الأنبياء للأطفال",
       "videoId": "mlGQD1ZbDbw",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "1jbtjavvado",
       "title": "قصة الثيران التلاتة والأسد | حكاية بعبرة للأطفال من كليلة ودمنة 🐂🦁",
       "videoId": "1jbtjavvado",
       "category": "hikaya",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "tHe5ovE0ZJU",
       "title": "قصة سيدنا موسى كاملة للأطفال | من الصندوق على النيل لشق البحر 🌊",
       "videoId": "tHe5ovE0ZJU",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "79_J6qw5CY0",
       "title": "قصة سيدنا نوح عليه السلام للأطفال | سفينة النجاة | قصص الأنبياء",
       "videoId": "79_J6qw5CY0",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "nSppWhHcxwk",
       "title": "قصة سيدنا يونس والحوت للأطفال | قصص الأنبياء للأطفال",
       "videoId": "nSppWhHcxwk",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "jOkjleBpGww",
       "title": "قصة الأسد زيزو والفأر الصغير فلفل | قصة للأطفال | The Lion and the Mouse",
       "videoId": "jOkjleBpGww",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "u0J0EelhU3A",
       "title": "سيدنا صالح والناقة 🐪 | قصص الأنبياء للأطفال | Prophet Salih and the She-Camel",
       "videoId": "u0J0EelhU3A",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "obSRcVFaIK0",
       "title": "سفينة سيدنا نوح عليه السلام 🚢 | قصص الأنبياء للأطفال مع فلفل وسمسم",
       "videoId": "obSRcVFaIK0",
       "category": "prophets",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "EwNoo2t7GrU",
       "title": "العجلة الجديدة 🚲 سفيان وعائشة | قصة أطفال عن المشاركة بين الإخوات",
       "videoId": "EwNoo2t7GrU",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "UWqHmacBzMc",
       "title": "الشجرة الصغيرة 🌱 سفيان وعائشة | قصص أطفال عن الصبر",
       "videoId": "UWqHmacBzMc",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "f1DjaK_LOWI",
       "title": "الواجب ولا اللعب؟ 📚 سفيان وعائشة | قصص أطفال عن النظام وعدم التأجيل",
       "videoId": "f1DjaK_LOWI",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "yjIFUxGyreQ",
       "title": "الفازة المكسورة 🏺 سفيان وعائشة | قصص أطفال عن الصدق",
       "videoId": "yjIFUxGyreQ",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "9qbKHq7fL8k",
       "title": "العصفورة الصغيرة 🐦 سفيان وعائشة | قصص أطفال عن الرحمة بالحيوان",
       "videoId": "9qbKHq7fL8k",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "AIF82wIH3RE",
       "title": "آخر حتة كيك 🍰 سفيان وعائشة | قصص أطفال عن المشاركة",
       "videoId": "AIF82wIH3RE",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "rIV6WWNGKd0",
       "title": "الطيارة الورق 🪁 سفيان وعائشة | قصص أطفال عن التعاون",
       "videoId": "rIV6WWNGKd0",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "QSJlzg4m2u8",
       "title": "الخوف من الضلمة 🔦 سفيان وعائشة وحيوانات الضل | قصص أطفال عن الشجاعة",
       "videoId": "QSJlzg4m2u8",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "Mw-vRp_J9QM",
       "title": "الكنز الحقيقي 💛 قصة سفيان وأخته عائشة | قصص أطفال عن المشاركة وحب الإخوة",
       "videoId": "Mw-vRp_J9QM",
       "category": "kids",
-      "format": "video"
+      "format": "video",
+      "orientation": "horizontal"
     },
     {
       "id": "9cKEk2CD0BQ",
       "title": "السلحفاة والبطتين 🐢🦆 | حكاية بعبرة عن اللسان اللي يضيع صاحبه | قصص أطفال بالعربي",
       "videoId": "9cKEk2CD0BQ",
       "category": "hikaya",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "BSaydsrlvdE",
       "title": "إبراهيم والملك المتكبر | قصة للأطفال | Prophet Ibrahim and the Arrogant King",
       "videoId": "BSaydsrlvdE",
       "category": "prophets",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "OPqtx9mzxxM",
       "title": "الطيور الأربعة وسيدنا إبراهيم | قصة للأطفال | Prophet Ibrahim and the Four Birds",
       "videoId": "OPqtx9mzxxM",
       "category": "prophets",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "h6q9QtKtUSA",
       "title": "قصة سيدنا سليمان والنملة للأطفال | Prophet Sulaiman and the Ant",
       "videoId": "h6q9QtKtUSA",
       "category": "prophets",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "p1i9tO9J5v8",
       "title": "قصة قابيل وهابيل | Habil and Qabil #Shorts",
       "videoId": "p1i9tO9J5v8",
       "category": "prophets",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "vqmXeDmPw30",
       "title": "الأسد والفأر | قصة للأطفال | The Lion and the Mouse",
       "videoId": "vqmXeDmPw30",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "A2M9bWH9BPg",
       "title": "سفيان أكل الشوكولاتة وقال الحقيقة | قصص أطفال | Kids Story About Honesty #shorts",
       "videoId": "A2M9bWH9BPg",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "s3RN3aqchzo",
       "title": "سفيان عايز يلعب GTA 6 🎮 جراند ثفت أوتو 6 | قصص أطفال | Kids Story #shorts",
       "videoId": "s3RN3aqchzo",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "pIfTgo_lPk8",
       "title": "الطيارة تطير 🪁 سفيان وعائشة | اللعب أحلى من التابلت #Shorts",
       "videoId": "pIfTgo_lPk8",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "Qfp91EmVMZE",
       "title": "سيدنا صالح والناقة 🐪 | قصص الأنبياء للأطفال #shorts",
       "videoId": "Qfp91EmVMZE",
       "category": "prophets",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "ucZxmrnaPHw",
       "title": "شوية كمان 📱😴 | سفيان وعائشة | قصة أطفال عن النوم بدري #shorts",
       "videoId": "ucZxmrnaPHw",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "6_zEUYyeVRg",
       "title": "سفيان مش عايز يشارك العجلة الجديدة 🚲 | قصة عن المشاركة #shorts",
       "videoId": "6_zEUYyeVRg",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "O2L868CFgG0",
       "title": "الواجب ولا اللعب؟ 📚 | سفيان وعائشة | Homework or Play? Kids Story #Shorts",
       "videoId": "O2L868CFgG0",
       "category": "kids",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     }
   ],
   "hadiths": [
@@ -1203,19 +1335,22 @@
       "id": "hadith-dWlypC138d0",
       "title": "قول باسم الله وكُل بيمينك 🍽️ | سفيان وعائشة | آداب الطعام للأطفال #shorts",
       "videoId": "dWlypC138d0",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "hadith-VZv7mSDzOzk",
       "title": "ماما بتسأل وسفيان بيجاوب: من ربك؟ ما دينك؟ 🌙 | Basic Islamic Questions for Kids",
       "videoId": "VZv7mSDzOzk",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     },
     {
       "id": "hadith-XAiBEcTezAE",
       "title": "نشر السلام بين الناس 🌷 حديث للأطفال",
       "videoId": "XAiBEcTezAE",
-      "format": "short"
+      "format": "short",
+      "orientation": "vertical"
     }
   ],
   "combinedQuizzes": []
