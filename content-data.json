@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-17T22:28:06Z",
+  "version": 2,
+  "updatedAt": "2026-12-18T10:27:32Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -806,6 +806,12 @@
               "title": "سورة المسد مكررة للأطفال | كل آية مرتين | Surah Al-Masad for Kids #shorts",
               "format": "short",
               "variant": "2x"
+            },
+            {
+              "videoId": "oow-HMJm68E",
+              "title": "سورة المسد ٣٠ دقيقة تكرار للأطفال | Surah Al-Masad 30 Min Repetition",
+              "format": "video",
+              "variant": "30min"
             }
           ]
         },
