@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-18T18:33:41Z",
+  "version": 4,
+  "updatedAt": "2026-12-18T20:20:03Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -328,14 +328,6 @@
           "videoId": "nrjOqvFLvt4",
           "title": "حفظ سورة التين للأطفال بالتدريج | Surah At-Tin for Kids",
           "format": "video",
-          "orientation": "horizontal"
-        },
-        {
-          "key": "repeat",
-          "videoId": "8kAe9cWTJMI",
-          "title": "سورة التين مكررة للأطفال | حفظ وترديد ٣ مرات | Surah At-Tin for Kids",
-          "format": "video",
-          "variant": "3x",
           "orientation": "horizontal"
         }
       ]
