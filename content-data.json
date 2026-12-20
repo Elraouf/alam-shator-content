@@ -1,6 +1,6 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-20T10:25:09Z",
+  "version": 8,
+  "updatedAt": "2026-12-20T20:19:45Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -831,13 +831,6 @@
           "format": "video",
           "variant": "3x",
           "alternates": [
-            {
-              "videoId": "Y6sSlA9XRis",
-              "title": "سورة النصر ٣٠ دقيقة تكرار للأطفال | Surah An-Nasr 30 Min Repetition",
-              "format": "video",
-              "variant": "30min",
-              "orientation": "horizontal"
-            },
             {
               "videoId": "Fjs8OPZ5E_o",
               "title": "سورة النصر مكررة للأطفال | كل آية مرتين | Surah An-Nasr for Kids #shorts",
