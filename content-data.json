@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-19T20:19:55Z",
+  "version": 7,
+  "updatedAt": "2026-12-20T10:25:09Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -725,6 +725,13 @@
       "ayat": 3,
       "number": 108,
       "methods": [
+        {
+          "key": "gradual",
+          "videoId": "mrnPOdiz8tc",
+          "title": "حفظ سورة الكوثر للأطفال بالتدريج | Surah Al-Kawthar for Kids",
+          "format": "video",
+          "orientation": "horizontal"
+        },
         {
           "key": "repeat",
           "videoId": "cC5rsUTtSUI",
