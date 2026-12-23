@@ -1,6 +1,6 @@
 {
-  "version": 14,
-  "updatedAt": "2026-12-23T10:26:26Z",
+  "version": 15,
+  "updatedAt": "2026-12-23T12:37:08Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1090,7 +1090,7 @@
   "stories": [
     {
       "id": "HxF7X-YBgRI",
-      "title": "قصة سيدنا هود عليه السلام وقوم عاد للأطفال | قصص الأنبياء للأطفال",
+      "title": "سيدنا هود وقوم عاد",
       "videoId": "HxF7X-YBgRI",
       "category": "prophets",
       "format": "video",
@@ -1098,7 +1098,7 @@
     },
     {
       "id": "mlGQD1ZbDbw",
-      "title": "قصة سيدنا سليمان والهدهد وبلقيس للأطفال | قصص الأنبياء للأطفال",
+      "title": "سيدنا سليمان والهدهد",
       "videoId": "mlGQD1ZbDbw",
       "category": "prophets",
       "format": "video",
@@ -1106,7 +1106,7 @@
     },
     {
       "id": "1jbtjavvado",
-      "title": "قصة الثيران التلاتة والأسد | حكاية بعبرة للأطفال من كليلة ودمنة 🐂🦁",
+      "title": "الثيران التلاتة والأسد",
       "videoId": "1jbtjavvado",
       "category": "hikaya",
       "format": "video",
@@ -1114,7 +1114,7 @@
     },
     {
       "id": "tHe5ovE0ZJU",
-      "title": "قصة سيدنا موسى كاملة للأطفال | من الصندوق على النيل لشق البحر 🌊",
+      "title": "قصة سيدنا موسى",
       "videoId": "tHe5ovE0ZJU",
       "category": "prophets",
       "format": "video",
@@ -1122,7 +1122,7 @@
     },
     {
       "id": "79_J6qw5CY0",
-      "title": "قصة سيدنا نوح عليه السلام للأطفال | سفينة النجاة | قصص الأنبياء",
+      "title": "سفينة سيدنا نوح",
       "videoId": "79_J6qw5CY0",
       "category": "prophets",
       "format": "video",
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "nSppWhHcxwk",
-      "title": "قصة سيدنا يونس والحوت للأطفال | قصص الأنبياء للأطفال",
+      "title": "سيدنا يونس والحوت",
       "videoId": "nSppWhHcxwk",
       "category": "prophets",
       "format": "video",
@@ -1138,7 +1138,7 @@
     },
     {
       "id": "jOkjleBpGww",
-      "title": "قصة الأسد زيزو والفأر الصغير فلفل | قصة للأطفال | The Lion and the Mouse",
+      "title": "الأسد زيزو والفأر فلفل",
       "videoId": "jOkjleBpGww",
       "category": "kids",
       "format": "video",
@@ -1146,7 +1146,7 @@
     },
     {
       "id": "u0J0EelhU3A",
-      "title": "سيدنا صالح والناقة 🐪 | قصص الأنبياء للأطفال | Prophet Salih and the She-Camel",
+      "title": "سيدنا صالح والناقة",
       "videoId": "u0J0EelhU3A",
       "category": "prophets",
       "format": "video",
@@ -1154,7 +1154,7 @@
     },
     {
       "id": "obSRcVFaIK0",
-      "title": "سفينة سيدنا نوح عليه السلام 🚢 | قصص الأنبياء للأطفال مع فلفل وسمسم",
+      "title": "سفينة سيدنا نوح",
       "videoId": "obSRcVFaIK0",
       "category": "prophets",
       "format": "video",
@@ -1162,7 +1162,7 @@
     },
     {
       "id": "EwNoo2t7GrU",
-      "title": "العجلة الجديدة 🚲 سفيان وعائشة | قصة أطفال عن المشاركة بين الإخوات",
+      "title": "العجلة الجديدة",
       "videoId": "EwNoo2t7GrU",
       "category": "kids",
       "format": "video",
@@ -1170,7 +1170,7 @@
     },
     {
       "id": "UWqHmacBzMc",
-      "title": "الشجرة الصغيرة 🌱 سفيان وعائشة | قصص أطفال عن الصبر",
+      "title": "الشجرة الصغيرة",
       "videoId": "UWqHmacBzMc",
       "category": "kids",
       "format": "video",
@@ -1178,7 +1178,7 @@
     },
     {
       "id": "f1DjaK_LOWI",
-      "title": "الواجب ولا اللعب؟ 📚 سفيان وعائشة | قصص أطفال عن النظام وعدم التأجيل",
+      "title": "الواجب ولا اللعب؟",
       "videoId": "f1DjaK_LOWI",
       "category": "kids",
       "format": "video",
@@ -1186,7 +1186,7 @@
     },
     {
       "id": "yjIFUxGyreQ",
-      "title": "الفازة المكسورة 🏺 سفيان وعائشة | قصص أطفال عن الصدق",
+      "title": "الفازة المكسورة",
       "videoId": "yjIFUxGyreQ",
       "category": "kids",
       "format": "video",
@@ -1194,7 +1194,7 @@
     },
     {
       "id": "9qbKHq7fL8k",
-      "title": "العصفورة الصغيرة 🐦 سفيان وعائشة | قصص أطفال عن الرحمة بالحيوان",
+      "title": "العصفورة الصغيرة",
       "videoId": "9qbKHq7fL8k",
       "category": "kids",
       "format": "video",
@@ -1202,7 +1202,7 @@
     },
     {
       "id": "AIF82wIH3RE",
-      "title": "آخر حتة كيك 🍰 سفيان وعائشة | قصص أطفال عن المشاركة",
+      "title": "آخر حتة كيك",
       "videoId": "AIF82wIH3RE",
       "category": "kids",
       "format": "video",
@@ -1210,7 +1210,7 @@
     },
     {
       "id": "rIV6WWNGKd0",
-      "title": "الطيارة الورق 🪁 سفيان وعائشة | قصص أطفال عن التعاون",
+      "title": "الطيارة الورق",
       "videoId": "rIV6WWNGKd0",
       "category": "kids",
       "format": "video",
@@ -1218,7 +1218,7 @@
     },
     {
       "id": "QSJlzg4m2u8",
-      "title": "الخوف من الضلمة 🔦 سفيان وعائشة وحيوانات الضل | قصص أطفال عن الشجاعة",
+      "title": "الخوف من الضلمة",
       "videoId": "QSJlzg4m2u8",
       "category": "kids",
       "format": "video",
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "Mw-vRp_J9QM",
-      "title": "الكنز الحقيقي 💛 قصة سفيان وأخته عائشة | قصص أطفال عن المشاركة وحب الإخوة",
+      "title": "الكنز الحقيقي",
       "videoId": "Mw-vRp_J9QM",
       "category": "kids",
       "format": "video",
@@ -1234,7 +1234,7 @@
     },
     {
       "id": "9cKEk2CD0BQ",
-      "title": "السلحفاة والبطتين 🐢🦆 | حكاية بعبرة عن اللسان اللي يضيع صاحبه | قصص أطفال بالعربي",
+      "title": "السلحفاة والبطتين",
       "videoId": "9cKEk2CD0BQ",
       "category": "hikaya",
       "format": "short",
@@ -1242,7 +1242,7 @@
     },
     {
       "id": "BSaydsrlvdE",
-      "title": "إبراهيم والملك المتكبر | قصة للأطفال | Prophet Ibrahim and the Arrogant King",
+      "title": "سيدنا إبراهيم والملك",
       "videoId": "BSaydsrlvdE",
       "category": "prophets",
       "format": "short",
@@ -1250,7 +1250,7 @@
     },
     {
       "id": "OPqtx9mzxxM",
-      "title": "الطيور الأربعة وسيدنا إبراهيم | قصة للأطفال | Prophet Ibrahim and the Four Birds",
+      "title": "الطيور الأربعة وسيدنا إبراهيم",
       "videoId": "OPqtx9mzxxM",
       "category": "prophets",
       "format": "short",
@@ -1258,7 +1258,7 @@
     },
     {
       "id": "h6q9QtKtUSA",
-      "title": "قصة سيدنا سليمان والنملة للأطفال | Prophet Sulaiman and the Ant",
+      "title": "سيدنا سليمان والنملة",
       "videoId": "h6q9QtKtUSA",
       "category": "prophets",
       "format": "short",
@@ -1266,7 +1266,7 @@
     },
     {
       "id": "p1i9tO9J5v8",
-      "title": "قصة قابيل وهابيل | Habil and Qabil #Shorts",
+      "title": "قابيل وهابيل",
       "videoId": "p1i9tO9J5v8",
       "category": "prophets",
       "format": "short",
@@ -1274,7 +1274,7 @@
     },
     {
       "id": "vqmXeDmPw30",
-      "title": "الأسد والفأر | قصة للأطفال | The Lion and the Mouse",
+      "title": "الأسد والفأر",
       "videoId": "vqmXeDmPw30",
       "category": "kids",
       "format": "short",
@@ -1282,7 +1282,7 @@
     },
     {
       "id": "A2M9bWH9BPg",
-      "title": "سفيان أكل الشوكولاتة وقال الحقيقة | قصص أطفال | Kids Story About Honesty #shorts",
+      "title": "الشوكولاتة والصدق",
       "videoId": "A2M9bWH9BPg",
       "category": "kids",
       "format": "short",
@@ -1290,7 +1290,7 @@
     },
     {
       "id": "s3RN3aqchzo",
-      "title": "سفيان عايز يلعب GTA 6 🎮 جراند ثفت أوتو 6 | قصص أطفال | Kids Story #shorts",
+      "title": "سفيان ولعبة GTA 6",
       "videoId": "s3RN3aqchzo",
       "category": "kids",
       "format": "short",
@@ -1298,7 +1298,7 @@
     },
     {
       "id": "pIfTgo_lPk8",
-      "title": "الطيارة تطير 🪁 سفيان وعائشة | اللعب أحلى من التابلت #Shorts",
+      "title": "الطيارة تطير",
       "videoId": "pIfTgo_lPk8",
       "category": "kids",
       "format": "short",
@@ -1306,7 +1306,7 @@
     },
     {
       "id": "Qfp91EmVMZE",
-      "title": "سيدنا صالح والناقة 🐪 | قصص الأنبياء للأطفال #shorts",
+      "title": "سيدنا صالح والناقة",
       "videoId": "Qfp91EmVMZE",
       "category": "prophets",
       "format": "short",
@@ -1314,7 +1314,7 @@
     },
     {
       "id": "ucZxmrnaPHw",
-      "title": "شوية كمان 📱😴 | سفيان وعائشة | قصة أطفال عن النوم بدري #shorts",
+      "title": "شوية كمان",
       "videoId": "ucZxmrnaPHw",
       "category": "kids",
       "format": "short",
@@ -1322,7 +1322,7 @@
     },
     {
       "id": "6_zEUYyeVRg",
-      "title": "سفيان مش عايز يشارك العجلة الجديدة 🚲 | قصة عن المشاركة #shorts",
+      "title": "مشاركة العجلة الجديدة",
       "videoId": "6_zEUYyeVRg",
       "category": "kids",
       "format": "short",
@@ -1330,7 +1330,7 @@
     },
     {
       "id": "O2L868CFgG0",
-      "title": "الواجب ولا اللعب؟ 📚 | سفيان وعائشة | Homework or Play? Kids Story #Shorts",
+      "title": "الواجب ولا اللعب؟",
       "videoId": "O2L868CFgG0",
       "category": "kids",
       "format": "short",
@@ -1340,21 +1340,21 @@
   "hadiths": [
     {
       "id": "hadith-dWlypC138d0",
-      "title": "قول باسم الله وكُل بيمينك 🍽️ | سفيان وعائشة | آداب الطعام للأطفال #shorts",
+      "title": "آداب الأكل",
       "videoId": "dWlypC138d0",
       "format": "short",
       "orientation": "vertical"
     },
     {
       "id": "hadith-VZv7mSDzOzk",
-      "title": "ماما بتسأل وسفيان بيجاوب: من ربك؟ ما دينك؟ 🌙 | Basic Islamic Questions for Kids",
+      "title": "من ربك؟ ما دينك؟",
       "videoId": "VZv7mSDzOzk",
       "format": "short",
       "orientation": "vertical"
     },
     {
       "id": "hadith-XAiBEcTezAE",
-      "title": "نشر السلام بين الناس 🌷 حديث للأطفال",
+      "title": "نشر السلام",
       "videoId": "XAiBEcTezAE",
       "format": "short",
       "orientation": "vertical"
