@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-23T04:11:30Z",
+  "version": 13,
+  "updatedAt": "2026-12-23T05:05:29Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1331,20 +1331,6 @@
     }
   ],
   "hadiths": [
-    {
-      "id": "hadith-jJUp3OPf9c0",
-      "title": "الإسلام متبني على كام ركن؟ | أركان الإسلام الخمسة للأطفال #Shorts",
-      "videoId": "jJUp3OPf9c0",
-      "format": "short",
-      "orientation": "vertical"
-    },
-    {
-      "id": "hadith-Ep1PqUWWdUE",
-      "title": "إيه الكلمة اللي بتخلّي الناس يحبّوا بعض؟ 🤔 | حديث نشر السلام للأطفال",
-      "videoId": "Ep1PqUWWdUE",
-      "format": "video",
-      "orientation": "horizontal"
-    },
     {
       "id": "hadith-dWlypC138d0",
       "title": "قول باسم الله وكُل بيمينك 🍽️ | سفيان وعائشة | آداب الطعام للأطفال #shorts",
