@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-23T12:37:08Z",
+  "version": 16,
+  "updatedAt": "2026-12-23T13:17:18Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1343,21 +1343,24 @@
       "title": "آداب الأكل",
       "videoId": "dWlypC138d0",
       "format": "short",
-      "orientation": "vertical"
+      "orientation": "vertical",
+      "icon": "🍽️"
     },
     {
       "id": "hadith-VZv7mSDzOzk",
       "title": "من ربك؟ ما دينك؟",
       "videoId": "VZv7mSDzOzk",
       "format": "short",
-      "orientation": "vertical"
+      "orientation": "vertical",
+      "icon": "🌟"
     },
     {
       "id": "hadith-XAiBEcTezAE",
       "title": "نشر السلام",
       "videoId": "XAiBEcTezAE",
       "format": "short",
-      "orientation": "vertical"
+      "orientation": "vertical",
+      "icon": "🤝"
     }
   ],
   "combinedQuizzes": []
