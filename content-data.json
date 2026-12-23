@@ -1,6 +1,6 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-23T13:17:18Z",
+  "version": 17,
+  "updatedAt": "2026-12-23T20:23:46Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1338,6 +1338,14 @@
     }
   ],
   "hadiths": [
+    {
+      "id": "hadith-DxCm0_QNtyU",
+      "title": "أركان الإسلام الخمسة",
+      "icon": "🕌",
+      "videoId": "DxCm0_QNtyU",
+      "format": "video",
+      "orientation": "horizontal"
+    },
     {
       "id": "hadith-dWlypC138d0",
       "title": "آداب الأكل",
