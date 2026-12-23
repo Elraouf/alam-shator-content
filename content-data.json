@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updatedAt": "2026-12-23T05:05:29Z",
+  "version": 14,
+  "updatedAt": "2026-12-23T10:26:26Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -745,6 +745,13 @@
               "format": "short",
               "variant": "2x",
               "orientation": "vertical"
+            },
+            {
+              "videoId": "lYOlpEzL_5M",
+              "title": "سورة الكوثر ٣٠ دقيقة تكرار للأطفال | Surah Al-Kawthar 30 Min Repetition",
+              "format": "video",
+              "orientation": "horizontal",
+              "variant": "30min"
             }
           ],
           "orientation": "horizontal"
