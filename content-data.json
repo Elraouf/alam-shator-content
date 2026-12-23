@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-22T15:26:40Z",
+  "version": 12,
+  "updatedAt": "2026-12-23T04:11:30Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1331,6 +1331,13 @@
     }
   ],
   "hadiths": [
+    {
+      "id": "hadith-jJUp3OPf9c0",
+      "title": "الإسلام متبني على كام ركن؟ | أركان الإسلام الخمسة للأطفال #Shorts",
+      "videoId": "jJUp3OPf9c0",
+      "format": "short",
+      "orientation": "vertical"
+    },
     {
       "id": "hadith-Ep1PqUWWdUE",
       "title": "إيه الكلمة اللي بتخلّي الناس يحبّوا بعض؟ 🤔 | حديث نشر السلام للأطفال",
