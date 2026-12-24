@@ -1,6 +1,6 @@
 {
-  "version": 18,
-  "updatedAt": "2026-12-24T06:26:54Z",
+  "version": 19,
+  "updatedAt": "2026-12-24T10:28:58Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -944,6 +944,13 @@
               "format": "short",
               "variant": "2x",
               "orientation": "vertical"
+            },
+            {
+              "videoId": "67O7M59YgWo",
+              "title": "سورة الإخلاص ٣٠ دقيقة تكرار للأطفال | Surah Al-Ikhlas 30 Min Repetition",
+              "format": "video",
+              "orientation": "horizontal",
+              "variant": "30min"
             }
           ],
           "orientation": "horizontal"
