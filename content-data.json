@@ -1,6 +1,6 @@
 {
-  "version": 22,
-  "updatedAt": "2026-12-25T10:24:00Z",
+  "version": 23,
+  "updatedAt": "2026-12-25T18:52:58Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1090,7 +1090,7 @@
   "stories": [
     {
       "id": "SY85Jn1r2eQ",
-      "title": "Learn More About Prophet Muhammad (peace be upon him)",
+      "title": "سيدنا محمد عليه الصلاة والسلام",
       "videoId": "SY85Jn1r2eQ",
       "category": "prophets",
       "format": "video",
@@ -1348,7 +1348,7 @@
   "hadiths": [
     {
       "id": "hadith-O2piYxAZLxY",
-      "title": "The Five Daily Prayers for Kids",
+      "title": "الصلوات الخمس",
       "icon": "✨",
       "videoId": "O2piYxAZLxY",
       "format": "video",
@@ -1356,7 +1356,7 @@
     },
     {
       "id": "hadith-Ij7HQYNoocM",
-      "title": "What Do We Say When We Hear the Adhan?",
+      "title": "الأذان والرد عليه",
       "icon": "✨",
       "videoId": "Ij7HQYNoocM",
       "format": "video",
@@ -1364,7 +1364,7 @@
     },
     {
       "id": "hadith-S6xWMxd8BRo",
-      "title": "The Rightly Guided Caliphs for Kids",
+      "title": "الخلفاء الراشدون",
       "icon": "✨",
       "videoId": "S6xWMxd8BRo",
       "format": "video",
@@ -1372,7 +1372,7 @@
     },
     {
       "id": "hadith-jkFZ2gW6PxE",
-      "title": "Who Is the True Muslim?",
+      "title": "حديث عدم الأذى",
       "icon": "✨",
       "videoId": "jkFZ2gW6PxE",
       "format": "video",
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "hadith-1DrQsPpeM0I",
-      "title": "Loving Good for Others",
+      "title": "حب الخير للآخرين",
       "icon": "✨",
       "videoId": "1DrQsPpeM0I",
       "format": "video",
@@ -1388,15 +1388,15 @@
     },
     {
       "id": "hadith-LNSMnjrYEB8",
-      "title": "Every Good Deed Is Charity",
-      "icon": "✨",
+      "title": "كل معروف صدقة",
+      "icon": "💰",
       "videoId": "LNSMnjrYEB8",
       "format": "video",
       "orientation": "horizontal"
     },
     {
       "id": "hadith-enz86OTy_CI",
-      "title": "Thanking People",
+      "title": "شكر الناس",
       "icon": "✨",
       "videoId": "enz86OTy_CI",
       "format": "video",
