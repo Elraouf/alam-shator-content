@@ -1,6 +1,6 @@
 {
-  "version": 20,
-  "updatedAt": "2026-12-24T15:27:20Z",
+  "version": 21,
+  "updatedAt": "2026-12-25T06:26:57Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -1081,6 +1081,14 @@
   ],
   "stories": [
     {
+      "id": "SY85Jn1r2eQ",
+      "title": "Learn More About Prophet Muhammad (peace be upon him)",
+      "videoId": "SY85Jn1r2eQ",
+      "category": "prophets",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
       "id": "HxF7X-YBgRI",
       "title": "سيدنا هود وقوم عاد",
       "videoId": "HxF7X-YBgRI",
@@ -1330,6 +1338,62 @@
     }
   ],
   "hadiths": [
+    {
+      "id": "hadith-O2piYxAZLxY",
+      "title": "The Five Daily Prayers for Kids",
+      "icon": "✨",
+      "videoId": "O2piYxAZLxY",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
+      "id": "hadith-Ij7HQYNoocM",
+      "title": "What Do We Say When We Hear the Adhan?",
+      "icon": "✨",
+      "videoId": "Ij7HQYNoocM",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
+      "id": "hadith-S6xWMxd8BRo",
+      "title": "The Rightly Guided Caliphs for Kids",
+      "icon": "✨",
+      "videoId": "S6xWMxd8BRo",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
+      "id": "hadith-jkFZ2gW6PxE",
+      "title": "Who Is the True Muslim?",
+      "icon": "✨",
+      "videoId": "jkFZ2gW6PxE",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
+      "id": "hadith-1DrQsPpeM0I",
+      "title": "Loving Good for Others",
+      "icon": "✨",
+      "videoId": "1DrQsPpeM0I",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
+      "id": "hadith-LNSMnjrYEB8",
+      "title": "Every Good Deed Is Charity",
+      "icon": "✨",
+      "videoId": "LNSMnjrYEB8",
+      "format": "video",
+      "orientation": "horizontal"
+    },
+    {
+      "id": "hadith-enz86OTy_CI",
+      "title": "Thanking People",
+      "icon": "✨",
+      "videoId": "enz86OTy_CI",
+      "format": "video",
+      "orientation": "horizontal"
+    },
     {
       "id": "hadith-CETKOtYAaFQ",
       "title": "حديث آداب الأكل",
