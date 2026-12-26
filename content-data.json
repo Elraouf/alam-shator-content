@@ -1,6 +1,6 @@
 {
-  "version": 24,
-  "updatedAt": "2026-12-26T06:26:12Z",
+  "version": 25,
+  "updatedAt": "2026-12-26T10:26:18Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -8,6 +8,13 @@
       "ayat": 7,
       "number": 1,
       "methods": [
+        {
+          "key": "gradual",
+          "videoId": "5mCV2wXRKEY",
+          "title": "حفظ سورة الفاتحة للأطفال بالتدريج | Surah Al-Fatiha for Kids",
+          "format": "video",
+          "orientation": "horizontal"
+        },
         {
           "key": "repeat",
           "videoId": "lEZ5T7VnhG8",
