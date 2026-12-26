@@ -1,6 +1,6 @@
 {
-  "version": 23,
-  "updatedAt": "2026-12-25T18:52:58Z",
+  "version": 24,
+  "updatedAt": "2026-12-26T06:26:12Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -8,13 +8,6 @@
       "ayat": 7,
       "number": 1,
       "methods": [
-        {
-          "key": "gradual",
-          "videoId": "Ki3pY5BPxSM",
-          "title": "حفظ سورة الفاتحة للأطفال بالتدريج | Surah Al-Fatiha for Kids",
-          "format": "video",
-          "orientation": "horizontal"
-        },
         {
           "key": "repeat",
           "videoId": "lEZ5T7VnhG8",
@@ -313,7 +306,16 @@
           "title": "سورة الشرح مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Ash-Sharh for Kids",
           "format": "video",
           "variant": "3x",
-          "orientation": "horizontal"
+          "orientation": "horizontal",
+          "alternates": [
+            {
+              "videoId": "VVYO8QMujhs",
+              "title": "حفظ سورة الشرح للأطفال بسهولة | أول ٣ آيات مع سفيان وعائشة #Shorts",
+              "format": "short",
+              "orientation": "vertical",
+              "variant": "unspecified"
+            }
+          ]
         }
       ]
     },
