@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "updatedAt": "2026-12-26T20:22:26Z",
+  "version": 27,
+  "updatedAt": "2026-12-27T10:20:01Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -21,7 +21,16 @@
           "title": "سورة الفاتحة مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Fatiha for Kids",
           "format": "video",
           "orientation": "horizontal",
-          "variant": "3x"
+          "variant": "3x",
+          "alternates": [
+            {
+              "videoId": "ToiQmRu_6WM",
+              "title": "سورة الفاتحة ٣٠ دقيقة تكرار للأطفال | Surah Al-Fatiha 30 Min Repetition",
+              "format": "video",
+              "orientation": "horizontal",
+              "variant": "30min"
+            }
+          ]
         }
       ]
     },
