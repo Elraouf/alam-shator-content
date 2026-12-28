@@ -1,6 +1,6 @@
 {
-  "version": 28,
-  "updatedAt": "2026-12-28T10:28:07Z",
+  "version": 29,
+  "updatedAt": "2026-12-28T15:32:52Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -477,7 +477,16 @@
           "title": "سورة العاديات مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Adiyat for Kids",
           "format": "video",
           "variant": "3x",
-          "orientation": "horizontal"
+          "orientation": "horizontal",
+          "alternates": [
+            {
+              "videoId": "BcL8IDUV4do",
+              "title": "سورة العاديات مكررة للأطفال ٣٠ دقيقة | Surah Al Adiyat for Kids",
+              "format": "video",
+              "orientation": "horizontal",
+              "variant": "30min"
+            }
+          ]
         }
       ]
     },
@@ -830,7 +839,7 @@
         },
         {
           "key": "quiz",
-          "videoId": "wJCV4lgJhyU",
+          "videoId": "MIlMGQO1IKE",
           "title": "اختبار حفظ سورة الكافرون للأطفال | اختبر نفسك | Surah Al-Kafirun Quiz for Kids",
           "format": "video",
           "orientation": "horizontal"
