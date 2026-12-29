@@ -1,6 +1,6 @@
 {
-  "version": 29,
-  "updatedAt": "2026-12-28T15:32:52Z",
+  "version": 30,
+  "updatedAt": "2026-12-29T15:57:51Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -509,7 +509,16 @@
           "title": "سورة القارعة مكررة للأطفال | حفظ وترديد ٣ مرات | Surah Al-Qariah for Kids",
           "format": "video",
           "variant": "3x",
-          "orientation": "horizontal"
+          "orientation": "horizontal",
+          "alternates": [
+            {
+              "videoId": "o21wzfs2Qjw",
+              "title": "سورة القارعة ٣٠ دقيقة تكرار للأطفال | Surah Al-Qariah 30 Min Repetition",
+              "format": "video",
+              "orientation": "horizontal",
+              "variant": "30min"
+            }
+          ]
         }
       ]
     },
