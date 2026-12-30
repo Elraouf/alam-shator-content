@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "updatedAt": "2026-12-30T10:19:47Z",
+  "version": 32,
+  "updatedAt": "2026-12-30T15:25:12Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -769,13 +769,6 @@
       "ayat": 3,
       "number": 108,
       "methods": [
-        {
-          "key": "listen",
-          "videoId": "AF7mZ8zzB5Y",
-          "title": "سورة الكوثر مكررة للأطفال | اسمع وردّد بنفسك | Surah Al-Kawthar",
-          "format": "video",
-          "orientation": "horizontal"
-        },
         {
           "key": "gradual",
           "videoId": "mrnPOdiz8tc",
