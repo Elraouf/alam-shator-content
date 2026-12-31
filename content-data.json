@@ -1,6 +1,6 @@
 {
-  "version": 33,
-  "updatedAt": "2026-12-31T07:55:48Z",
+  "version": 34,
+  "updatedAt": "2026-12-31T10:22:42Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -626,6 +626,13 @@
               "format": "short",
               "variant": "2x",
               "orientation": "vertical"
+            },
+            {
+              "videoId": "Xt4MOeRgu-E",
+              "title": "سورة الهمزة ٣٠ دقيقة تكرار للأطفال | Surah Al-Humazah 30 Min Repetition",
+              "format": "video",
+              "orientation": "horizontal",
+              "variant": "30min"
             }
           ],
           "orientation": "horizontal"
