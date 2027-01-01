@@ -1,6 +1,6 @@
 {
-  "version": 34,
-  "updatedAt": "2026-12-31T10:22:42Z",
+  "version": 35,
+  "updatedAt": "2027-01-01T10:22:38Z",
   "surahs": [
     {
       "id": "al-fatiha",
@@ -232,6 +232,13 @@
       "ayat": 20,
       "number": 90,
       "methods": [
+        {
+          "key": "gradual",
+          "videoId": "qjtiLKS_agM",
+          "title": "حفظ سورة البلد للأطفال بالتدريج | Surah Al-Balad for Kids",
+          "format": "video",
+          "orientation": "horizontal"
+        },
         {
           "key": "repeat",
           "videoId": "w0DSbWXEj9s",
